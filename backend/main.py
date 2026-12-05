@@ -7,7 +7,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field, StrictInt
 
 app = FastAPI(
-    title="API Dashboard Perpustakaan (Soal A)",
+    title="Backend Dashboard Perpustakaan",
     description="REST API FastAPI in-memory untuk manajemen koleksi buku UTS Web Application Development.",
     version="1.0.0",
 )
