@@ -1,0 +1,2102 @@
+[
+  {
+    "id": 1,
+    "judul": "Panduan Praktis Sistem Terdistribusi",
+    "penulis": "Larasati Putri",
+    "kategori": "Teknologi",
+    "stok": 13
+  },
+  {
+    "id": 2,
+    "judul": "Rahasia Bukit Sunyi",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Fiksi",
+    "stok": 23
+  },
+  {
+    "id": 3,
+    "judul": "Perjalanan Jalur Sutra",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Sejarah",
+    "stok": 0
+  },
+  {
+    "id": 4,
+    "judul": "Prinsip Astronomi Modern",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Sains",
+    "stok": 6
+  },
+  {
+    "id": 5,
+    "judul": "Inovasi Layanan Pelanggan",
+    "penulis": "Citra Kirana",
+    "kategori": "Bisnis",
+    "stok": 20
+  },
+  {
+    "id": 6,
+    "judul": "Dinamika Pengambilan Keputusan",
+    "penulis": "Kartika Sari",
+    "kategori": "Psikologi",
+    "stok": 11
+  },
+  {
+    "id": 7,
+    "judul": "Eksperimen Desain Grafis",
+    "penulis": "Nisa Aulia",
+    "kategori": "Desain",
+    "stok": 2
+  },
+  {
+    "id": 8,
+    "judul": "Refleksi Kopi dan Senja",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Sastra",
+    "stok": 0
+  },
+  {
+    "id": 9,
+    "judul": "Optimasi Komputasi Awan",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Teknologi",
+    "stok": 7
+  },
+  {
+    "id": 10,
+    "judul": "Jejak di Rumah Kaca",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Fiksi",
+    "stok": 4
+  },
+  {
+    "id": 11,
+    "judul": "Peta Revolusi Industri",
+    "penulis": "Dina Mariana",
+    "kategori": "Sejarah",
+    "stok": 25
+  },
+  {
+    "id": 12,
+    "judul": "Analisis Oseanografi",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Sains",
+    "stok": 1
+  },
+  {
+    "id": 13,
+    "judul": "Inovasi Operasional Ritel",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Bisnis",
+    "stok": 13
+  },
+  {
+    "id": 14,
+    "judul": "Seni Perilaku Konsumen",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Psikologi",
+    "stok": 3
+  },
+  {
+    "id": 15,
+    "judul": "Komposisi Desain Grafis",
+    "penulis": "Kartika Sari",
+    "kategori": "Desain",
+    "stok": 3
+  },
+  {
+    "id": 16,
+    "judul": "Kumpulan Kata yang Tertinggal",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Sastra",
+    "stok": 23
+  },
+  {
+    "id": 17,
+    "judul": "Pengantar Aplikasi Web",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Teknologi",
+    "stok": 14
+  },
+  {
+    "id": 18,
+    "judul": "Pagi Tanpa Stasiun Tua",
+    "penulis": "Larasati Putri",
+    "kategori": "Fiksi",
+    "stok": 7
+  },
+  {
+    "id": 19,
+    "judul": "Jejak Budaya Pesisir",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Sejarah",
+    "stok": 8
+  },
+  {
+    "id": 20,
+    "judul": "Struktur Genetika Dasar",
+    "penulis": "Maya Sari",
+    "kategori": "Sains",
+    "stok": 4
+  },
+  {
+    "id": 21,
+    "judul": "Ekonomi Rantai Pasok",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Bisnis",
+    "stok": 2
+  },
+  {
+    "id": 22,
+    "judul": "Kekuatan Belajar Mandiri",
+    "penulis": "Bagus Permana",
+    "kategori": "Psikologi",
+    "stok": 5
+  },
+  {
+    "id": 23,
+    "judul": "Konsep Ilustrasi Digital",
+    "penulis": "Putri Anggraini",
+    "kategori": "Desain",
+    "stok": 2
+  },
+  {
+    "id": 24,
+    "judul": "Prosa Kopi dan Senja",
+    "penulis": "Sinta Maharani",
+    "kategori": "Sastra",
+    "stok": 9
+  },
+  {
+    "id": 25,
+    "judul": "Dasar-Dasar Kecerdasan Buatan",
+    "penulis": "Maya Sari",
+    "kategori": "Teknologi",
+    "stok": 18
+  },
+  {
+    "id": 26,
+    "judul": "Surat dari Pasar Malam",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Fiksi",
+    "stok": 23
+  },
+  {
+    "id": 27,
+    "judul": "Jejak Kerajaan Kuno",
+    "penulis": "Nisa Aulia",
+    "kategori": "Sejarah",
+    "stok": 23
+  },
+  {
+    "id": 28,
+    "judul": "Eksperimen Genetika Dasar",
+    "penulis": "Bagus Permana",
+    "kategori": "Sains",
+    "stok": 0
+  },
+  {
+    "id": 29,
+    "judul": "Model Investasi Berkelanjutan",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Bisnis",
+    "stok": 0
+  },
+  {
+    "id": 30,
+    "judul": "Dinamika Belajar Mandiri",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Psikologi",
+    "stok": 22
+  },
+  {
+    "id": 31,
+    "judul": "Tipografi Warna dan Ruang",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Desain",
+    "stok": 22
+  },
+  {
+    "id": 32,
+    "judul": "Sajak Ruang Tunggu",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Sastra",
+    "stok": 2
+  },
+  {
+    "id": 33,
+    "judul": "Navigasi Sistem Terdistribusi",
+    "penulis": "Rendra Pratama",
+    "kategori": "Teknologi",
+    "stok": 21
+  },
+  {
+    "id": 34,
+    "judul": "Langkah Menuju Ujung Dermaga",
+    "penulis": "Larasati Putri",
+    "kategori": "Fiksi",
+    "stok": 15
+  },
+  {
+    "id": 35,
+    "judul": "Jejak Kota-Kota Tua",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Sejarah",
+    "stok": 8
+  },
+  {
+    "id": 36,
+    "judul": "Memahami Kimia Organik",
+    "penulis": "Nisa Aulia",
+    "kategori": "Sains",
+    "stok": 23
+  },
+  {
+    "id": 37,
+    "judul": "Model Rantai Pasok",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Bisnis",
+    "stok": 23
+  },
+  {
+    "id": 38,
+    "judul": "Dinamika Belajar Mandiri: Lanjutan",
+    "penulis": "Nisa Aulia",
+    "kategori": "Psikologi",
+    "stok": 23
+  },
+  {
+    "id": 39,
+    "judul": "Sistem Warna dan Ruang",
+    "penulis": "Dewi Lestari",
+    "kategori": "Desain",
+    "stok": 3
+  },
+  {
+    "id": 40,
+    "judul": "Dialog Jendela Kereta",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Sastra",
+    "stok": 2
+  },
+  {
+    "id": 41,
+    "judul": "Optimasi Sistem Terdistribusi",
+    "penulis": "Citra Kirana",
+    "kategori": "Teknologi",
+    "stok": 13
+  },
+  {
+    "id": 42,
+    "judul": "Hujan di Atas Kota Pelabuhan",
+    "penulis": "Indah Permata",
+    "kategori": "Fiksi",
+    "stok": 0
+  },
+  {
+    "id": 43,
+    "judul": "Jejak Kota-Kota Tua: Jilid II",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Sejarah",
+    "stok": 16
+  },
+  {
+    "id": 44,
+    "judul": "Dinamika Astronomi Modern",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Sains",
+    "stok": 4
+  },
+  {
+    "id": 45,
+    "judul": "Analisis Rantai Pasok",
+    "penulis": "Citra Kirana",
+    "kategori": "Bisnis",
+    "stok": 24
+  },
+  {
+    "id": 46,
+    "judul": "Keseimbangan Kecerdasan Emosional",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Psikologi",
+    "stok": 19
+  },
+  {
+    "id": 47,
+    "judul": "Tipografi Pengalaman Pengguna",
+    "penulis": "Bagus Permana",
+    "kategori": "Desain",
+    "stok": 17
+  },
+  {
+    "id": 48,
+    "judul": "Bunga Rampai Jendela Kereta",
+    "penulis": "Reza Pahlevi",
+    "kategori": "Sastra",
+    "stok": 7
+  },
+  {
+    "id": 49,
+    "judul": "Panduan Praktis Sistem Terdistribusi: Lanjutan",
+    "penulis": "Larasati Putri",
+    "kategori": "Teknologi",
+    "stok": 9
+  },
+  {
+    "id": 50,
+    "judul": "Hujan di Atas Stasiun Tua",
+    "penulis": "Bagus Permana",
+    "kategori": "Fiksi",
+    "stok": 10
+  },
+  {
+    "id": 51,
+    "judul": "Dinamika Revolusi Industri",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sejarah",
+    "stok": 8
+  },
+  {
+    "id": 52,
+    "judul": "Dinamika Kimia Organik",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Sains",
+    "stok": 0
+  },
+  {
+    "id": 53,
+    "judul": "Strategi Produk Digital",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Bisnis",
+    "stok": 13
+  },
+  {
+    "id": 54,
+    "judul": "Kesadaran Hubungan Sosial",
+    "penulis": "Dina Mariana",
+    "kategori": "Psikologi",
+    "stok": 18
+  },
+  {
+    "id": 55,
+    "judul": "Prinsip Identitas Visual",
+    "penulis": "Dimas Saputra",
+    "kategori": "Desain",
+    "stok": 4
+  },
+  {
+    "id": 56,
+    "judul": "Prosa Suara dari Timur",
+    "penulis": "Reza Pahlevi",
+    "kategori": "Sastra",
+    "stok": 23
+  },
+  {
+    "id": 57,
+    "judul": "Keamanan Aplikasi Web",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Teknologi",
+    "stok": 2
+  },
+  {
+    "id": 58,
+    "judul": "Surat dari Rumah Kaca",
+    "penulis": "Ratna Dewi",
+    "kategori": "Fiksi",
+    "stok": 0
+  },
+  {
+    "id": 59,
+    "judul": "Jejak Maritim Nusantara",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Sejarah",
+    "stok": 22
+  },
+  {
+    "id": 60,
+    "judul": "Dinamika Biologi Molekuler",
+    "penulis": "Putri Anggraini",
+    "kategori": "Sains",
+    "stok": 0
+  },
+  {
+    "id": 61,
+    "judul": "Manajemen Rantai Pasok",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Bisnis",
+    "stok": 0
+  },
+  {
+    "id": 62,
+    "judul": "Pola Pikir Perilaku Konsumen",
+    "penulis": "Dina Mariana",
+    "kategori": "Psikologi",
+    "stok": 0
+  },
+  {
+    "id": 63,
+    "judul": "Konsep Tata Letak Editorial",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Desain",
+    "stok": 7
+  },
+  {
+    "id": 64,
+    "judul": "Kumpulan Kertas Kosong",
+    "penulis": "Putri Anggraini",
+    "kategori": "Sastra",
+    "stok": 24
+  },
+  {
+    "id": 65,
+    "judul": "Optimasi Basis Data",
+    "penulis": "Larasati Putri",
+    "kategori": "Teknologi",
+    "stok": 3
+  },
+  {
+    "id": 66,
+    "judul": "Cerita dari Lembah Kabut",
+    "penulis": "Dewi Lestari",
+    "kategori": "Fiksi",
+    "stok": 3
+  },
+  {
+    "id": 67,
+    "judul": "Warisan Kerajaan Kuno",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Sejarah",
+    "stok": 0
+  },
+  {
+    "id": 68,
+    "judul": "Struktur Kimia Organik",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Sains",
+    "stok": 0
+  },
+  {
+    "id": 69,
+    "judul": "Analisis Operasional Ritel",
+    "penulis": "Dina Mariana",
+    "kategori": "Bisnis",
+    "stok": 3
+  },
+  {
+    "id": 70,
+    "judul": "Seni Kecerdasan Emosional",
+    "penulis": "Dewi Lestari",
+    "kategori": "Psikologi",
+    "stok": 2
+  },
+  {
+    "id": 71,
+    "judul": "Anatomi Warna dan Ruang",
+    "penulis": "Rendra Pratama",
+    "kategori": "Desain",
+    "stok": 22
+  },
+  {
+    "id": 72,
+    "judul": "Dialog Suara dari Timur",
+    "penulis": "Dina Mariana",
+    "kategori": "Sastra",
+    "stok": 9
+  },
+  {
+    "id": 73,
+    "judul": "Dasar-Dasar Basis Data",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Teknologi",
+    "stok": 0
+  },
+  {
+    "id": 74,
+    "judul": "Pagi Tanpa Pulau Karang",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Fiksi",
+    "stok": 5
+  },
+  {
+    "id": 75,
+    "judul": "Warisan Kota-Kota Tua",
+    "penulis": "Putri Anggraini",
+    "kategori": "Sejarah",
+    "stok": 14
+  },
+  {
+    "id": 76,
+    "judul": "Memahami Ekologi Tropis",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Sains",
+    "stok": 7
+  },
+  {
+    "id": 77,
+    "judul": "Rencana Operasional Ritel",
+    "penulis": "Ratna Dewi",
+    "kategori": "Bisnis",
+    "stok": 0
+  },
+  {
+    "id": 78,
+    "judul": "Psikologi Fokus dan Produktivitas",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Psikologi",
+    "stok": 4
+  },
+  {
+    "id": 79,
+    "judul": "Eksperimen Komunikasi Visual",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Desain",
+    "stok": 0
+  },
+  {
+    "id": 80,
+    "judul": "Esai Malam Panjang",
+    "penulis": "Kevin Halim",
+    "kategori": "Sastra",
+    "stok": 0
+  },
+  {
+    "id": 81,
+    "judul": "Eksplorasi Pengembangan Frontend",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Teknologi",
+    "stok": 2
+  },
+  {
+    "id": 82,
+    "judul": "Cerita dari Ujung Dermaga",
+    "penulis": "Dina Mariana",
+    "kategori": "Fiksi",
+    "stok": 7
+  },
+  {
+    "id": 83,
+    "judul": "Warisan Kota-Kota Tua: Studi Kasus",
+    "penulis": "Nisa Aulia",
+    "kategori": "Sejarah",
+    "stok": 17
+  },
+  {
+    "id": 84,
+    "judul": "Dinamika Termodinamika",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Sains",
+    "stok": 10
+  },
+  {
+    "id": 85,
+    "judul": "Inovasi Rantai Pasok",
+    "penulis": "Dina Mariana",
+    "kategori": "Bisnis",
+    "stok": 11
+  },
+  {
+    "id": 86,
+    "judul": "Kesadaran Pengambilan Keputusan",
+    "penulis": "Budi Hartono",
+    "kategori": "Psikologi",
+    "stok": 3
+  },
+  {
+    "id": 87,
+    "judul": "Eksperimen Tata Letak Editorial",
+    "penulis": "Maya Sari",
+    "kategori": "Desain",
+    "stok": 1
+  },
+  {
+    "id": 88,
+    "judul": "Antologi Jendela Kereta",
+    "penulis": "Kevin Halim",
+    "kategori": "Sastra",
+    "stok": 4
+  },
+  {
+    "id": 89,
+    "judul": "Implementasi Jaringan Komputer",
+    "penulis": "Maya Sari",
+    "kategori": "Teknologi",
+    "stok": 2
+  },
+  {
+    "id": 90,
+    "judul": "Bayangan Taman Kota",
+    "penulis": "Kevin Halim",
+    "kategori": "Fiksi",
+    "stok": 14
+  },
+  {
+    "id": 91,
+    "judul": "Peta Jalur Sutra",
+    "penulis": "Ratna Dewi",
+    "kategori": "Sejarah",
+    "stok": 23
+  },
+  {
+    "id": 92,
+    "judul": "Pengantar Kimia Organik",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Sains",
+    "stok": 14
+  },
+  {
+    "id": 93,
+    "judul": "Pemasaran Operasional Ritel",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Bisnis",
+    "stok": 0
+  },
+  {
+    "id": 94,
+    "judul": "Kesadaran Ketahanan Mental",
+    "penulis": "Bagus Permana",
+    "kategori": "Psikologi",
+    "stok": 16
+  },
+  {
+    "id": 95,
+    "judul": "Konsep Komunikasi Visual",
+    "penulis": "Dina Mariana",
+    "kategori": "Desain",
+    "stok": 0
+  },
+  {
+    "id": 96,
+    "judul": "Monolog Cahaya Pagi",
+    "penulis": "Rendra Pratama",
+    "kategori": "Sastra",
+    "stok": 4
+  },
+  {
+    "id": 97,
+    "judul": "Navigasi Pengembangan Frontend",
+    "penulis": "Kevin Halim",
+    "kategori": "Teknologi",
+    "stok": 12
+  },
+  {
+    "id": 98,
+    "judul": "Lentera Bukit Sunyi",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Fiksi",
+    "stok": 16
+  },
+  {
+    "id": 99,
+    "judul": "Warisan Kerajaan Kuno: Seri Pengayaan",
+    "penulis": "Ratna Dewi",
+    "kategori": "Sejarah",
+    "stok": 19
+  },
+  {
+    "id": 100,
+    "judul": "Kajian Ekologi Tropis",
+    "penulis": "Bagus Permana",
+    "kategori": "Sains",
+    "stok": 12
+  },
+  {
+    "id": 101,
+    "judul": "Rencana Rantai Pasok",
+    "penulis": "Maya Sari",
+    "kategori": "Bisnis",
+    "stok": 15
+  },
+  {
+    "id": 102,
+    "judul": "Kekuatan Pengambilan Keputusan",
+    "penulis": "Bagus Permana",
+    "kategori": "Psikologi",
+    "stok": 2
+  },
+  {
+    "id": 103,
+    "judul": "Konsep Grid Modern",
+    "penulis": "Dewi Lestari",
+    "kategori": "Desain",
+    "stok": 20
+  },
+  {
+    "id": 104,
+    "judul": "Prosa Cahaya Pagi",
+    "penulis": "Reza Pahlevi",
+    "kategori": "Sastra",
+    "stok": 11
+  },
+  {
+    "id": 105,
+    "judul": "Panduan Praktis Basis Data",
+    "penulis": "Ratna Dewi",
+    "kategori": "Teknologi",
+    "stok": 25
+  },
+  {
+    "id": 106,
+    "judul": "Langkah Menuju Stasiun Tua",
+    "penulis": "Budi Hartono",
+    "kategori": "Fiksi",
+    "stok": 13
+  },
+  {
+    "id": 107,
+    "judul": "Sejarah Singkat Perdagangan Rempah",
+    "penulis": "Larasati Putri",
+    "kategori": "Sejarah",
+    "stok": 0
+  },
+  {
+    "id": 108,
+    "judul": "Memahami Oseanografi",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sains",
+    "stok": 8
+  },
+  {
+    "id": 109,
+    "judul": "Rencana Organisasi Agile",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Bisnis",
+    "stok": 4
+  },
+  {
+    "id": 110,
+    "judul": "Kesadaran Kecerdasan Emosional",
+    "penulis": "Dina Mariana",
+    "kategori": "Psikologi",
+    "stok": 1
+  },
+  {
+    "id": 111,
+    "judul": "Tipografi Ilustrasi Digital",
+    "penulis": "Dewi Lestari",
+    "kategori": "Desain",
+    "stok": 5
+  },
+  {
+    "id": 112,
+    "judul": "Antologi Malam Panjang",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sastra",
+    "stok": 1
+  },
+  {
+    "id": 113,
+    "judul": "Dasar-Dasar Pemrograman Python",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Teknologi",
+    "stok": 23
+  },
+  {
+    "id": 114,
+    "judul": "Bayangan Pasar Malam",
+    "penulis": "Bagus Permana",
+    "kategori": "Fiksi",
+    "stok": 22
+  },
+  {
+    "id": 115,
+    "judul": "Peta Kebangkitan Asia",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sejarah",
+    "stok": 21
+  },
+  {
+    "id": 116,
+    "judul": "Eksperimen Astronomi Modern",
+    "penulis": "Nisa Aulia",
+    "kategori": "Sains",
+    "stok": 14
+  },
+  {
+    "id": 117,
+    "judul": "Analisis Investasi Berkelanjutan",
+    "penulis": "Dewi Lestari",
+    "kategori": "Bisnis",
+    "stok": 14
+  },
+  {
+    "id": 118,
+    "judul": "Seni Fokus dan Produktivitas",
+    "penulis": "Ratna Dewi",
+    "kategori": "Psikologi",
+    "stok": 3
+  },
+  {
+    "id": 119,
+    "judul": "Anatomi Pengalaman Pengguna",
+    "penulis": "Maya Sari",
+    "kategori": "Desain",
+    "stok": 2
+  },
+  {
+    "id": 120,
+    "judul": "Esai Cahaya Pagi",
+    "penulis": "Bagus Permana",
+    "kategori": "Sastra",
+    "stok": 0
+  },
+  {
+    "id": 121,
+    "judul": "Optimasi Pengembangan Frontend",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Teknologi",
+    "stok": 7
+  },
+  {
+    "id": 122,
+    "judul": "Lentera Lembah Kabut",
+    "penulis": "Kartika Sari",
+    "kategori": "Fiksi",
+    "stok": 24
+  },
+  {
+    "id": 123,
+    "judul": "Jejak Naskah Klasik",
+    "penulis": "Kevin Halim",
+    "kategori": "Sejarah",
+    "stok": 1
+  },
+  {
+    "id": 124,
+    "judul": "Eksperimen Termodinamika",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Sains",
+    "stok": 19
+  },
+  {
+    "id": 125,
+    "judul": "Analisis Organisasi Agile",
+    "penulis": "Larasati Putri",
+    "kategori": "Bisnis",
+    "stok": 21
+  },
+  {
+    "id": 126,
+    "judul": "Dinamika Perilaku Konsumen",
+    "penulis": "Ratna Dewi",
+    "kategori": "Psikologi",
+    "stok": 18
+  },
+  {
+    "id": 127,
+    "judul": "Eksperimen Identitas Visual",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Desain",
+    "stok": 10
+  },
+  {
+    "id": 128,
+    "judul": "Dialog Musim Hujan",
+    "penulis": "Citra Kirana",
+    "kategori": "Sastra",
+    "stok": 24
+  },
+  {
+    "id": 129,
+    "judul": "Arsitektur API Modern",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Teknologi",
+    "stok": 10
+  },
+  {
+    "id": 130,
+    "judul": "Jejak di Pulau Karang",
+    "penulis": "Maya Sari",
+    "kategori": "Fiksi",
+    "stok": 0
+  },
+  {
+    "id": 131,
+    "judul": "Warisan Kota-Kota Tua: Kontemporer",
+    "penulis": "Dimas Saputra",
+    "kategori": "Sejarah",
+    "stok": 4
+  },
+  {
+    "id": 132,
+    "judul": "Kajian Ekologi Tropis: Jilid II",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Sains",
+    "stok": 23
+  },
+  {
+    "id": 133,
+    "judul": "Kepemimpinan Keuangan Korporat",
+    "penulis": "Nisa Aulia",
+    "kategori": "Bisnis",
+    "stok": 7
+  },
+  {
+    "id": 134,
+    "judul": "Memahami Kecerdasan Emosional",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Psikologi",
+    "stok": 1
+  },
+  {
+    "id": 135,
+    "judul": "Estetika Tata Letak Editorial",
+    "penulis": "Citra Kirana",
+    "kategori": "Desain",
+    "stok": 1
+  },
+  {
+    "id": 136,
+    "judul": "Sajak Jendela Kereta",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Sastra",
+    "stok": 17
+  },
+  {
+    "id": 137,
+    "judul": "Eksplorasi Mikroservis",
+    "penulis": "Nisa Aulia",
+    "kategori": "Teknologi",
+    "stok": 9
+  },
+  {
+    "id": 138,
+    "judul": "Rahasia Taman Kota",
+    "penulis": "Rendra Pratama",
+    "kategori": "Fiksi",
+    "stok": 0
+  },
+  {
+    "id": 139,
+    "judul": "Arsip Naskah Klasik",
+    "penulis": "Maya Sari",
+    "kategori": "Sejarah",
+    "stok": 18
+  },
+  {
+    "id": 140,
+    "judul": "Prinsip Kimia Organik",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Sains",
+    "stok": 13
+  },
+  {
+    "id": 141,
+    "judul": "Pertumbuhan Organisasi Agile",
+    "penulis": "Budi Hartono",
+    "kategori": "Bisnis",
+    "stok": 24
+  },
+  {
+    "id": 142,
+    "judul": "Memahami Ketahanan Mental",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Psikologi",
+    "stok": 17
+  },
+  {
+    "id": 143,
+    "judul": "Anatomi Desain Grafis",
+    "penulis": "Bagus Permana",
+    "kategori": "Desain",
+    "stok": 0
+  },
+  {
+    "id": 144,
+    "judul": "Prosa Kopi dan Senja: Lanjutan",
+    "penulis": "Kartika Sari",
+    "kategori": "Sastra",
+    "stok": 20
+  },
+  {
+    "id": 145,
+    "judul": "Dasar-Dasar Kecerdasan Buatan: Pendekatan Praktis",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Teknologi",
+    "stok": 14
+  },
+  {
+    "id": 146,
+    "judul": "Pagi Tanpa Pasar Malam",
+    "penulis": "Dimas Saputra",
+    "kategori": "Fiksi",
+    "stok": 24
+  },
+  {
+    "id": 147,
+    "judul": "Warisan Kota-Kota Tua: Jilid II",
+    "penulis": "Larasati Putri",
+    "kategori": "Sejarah",
+    "stok": 4
+  },
+  {
+    "id": 148,
+    "judul": "Memahami Oseanografi: Lanjutan",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Sains",
+    "stok": 4
+  },
+  {
+    "id": 149,
+    "judul": "Kepemimpinan Rantai Pasok",
+    "penulis": "Budi Hartono",
+    "kategori": "Bisnis",
+    "stok": 17
+  },
+  {
+    "id": 150,
+    "judul": "Dinamika Ketahanan Mental",
+    "penulis": "Kartika Sari",
+    "kategori": "Psikologi",
+    "stok": 5
+  },
+  {
+    "id": 151,
+    "judul": "Panduan Komunikasi Visual",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Desain",
+    "stok": 0
+  },
+  {
+    "id": 152,
+    "judul": "Kumpulan Cahaya Pagi",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Sastra",
+    "stok": 21
+  },
+  {
+    "id": 153,
+    "judul": "Pengantar Pemrograman Python",
+    "penulis": "Dewi Lestari",
+    "kategori": "Teknologi",
+    "stok": 21
+  },
+  {
+    "id": 154,
+    "judul": "Senja di Bukit Sunyi",
+    "penulis": "Kartika Sari",
+    "kategori": "Fiksi",
+    "stok": 4
+  },
+  {
+    "id": 155,
+    "judul": "Sejarah Singkat Revolusi Industri",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Sejarah",
+    "stok": 17
+  },
+  {
+    "id": 156,
+    "judul": "Dinamika Neurobiologi",
+    "penulis": "Ratna Dewi",
+    "kategori": "Sains",
+    "stok": 5
+  },
+  {
+    "id": 157,
+    "judul": "Kepemimpinan Investasi Berkelanjutan",
+    "penulis": "Larasati Putri",
+    "kategori": "Bisnis",
+    "stok": 3
+  },
+  {
+    "id": 158,
+    "judul": "Seni Kecerdasan Emosional: Untuk Pemula",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Psikologi",
+    "stok": 0
+  },
+  {
+    "id": 159,
+    "judul": "Estetika Tata Letak Editorial: Studi Kasus",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Desain",
+    "stok": 14
+  },
+  {
+    "id": 160,
+    "judul": "Monolog Malam Panjang",
+    "penulis": "Sari Wulandari",
+    "kategori": "Sastra",
+    "stok": 9
+  },
+  {
+    "id": 161,
+    "judul": "Pengantar Basis Data",
+    "penulis": "Arif Budiman",
+    "kategori": "Teknologi",
+    "stok": 2
+  },
+  {
+    "id": 162,
+    "judul": "Senja di Rumah Kaca",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Fiksi",
+    "stok": 1
+  },
+  {
+    "id": 163,
+    "judul": "Peta Revolusi Industri: Pendekatan Praktis",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Sejarah",
+    "stok": 21
+  },
+  {
+    "id": 164,
+    "judul": "Pengantar Oseanografi",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sains",
+    "stok": 4
+  },
+  {
+    "id": 165,
+    "judul": "Kepemimpinan Rantai Pasok: Edisi Revisi",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Bisnis",
+    "stok": 4
+  },
+  {
+    "id": 166,
+    "judul": "Seni Perilaku Konsumen: Kontemporer",
+    "penulis": "Indah Permata",
+    "kategori": "Psikologi",
+    "stok": 0
+  },
+  {
+    "id": 167,
+    "judul": "Prinsip Identitas Visual: Pendekatan Praktis",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Desain",
+    "stok": 15
+  },
+  {
+    "id": 168,
+    "judul": "Sajak Kopi dan Senja",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Sastra",
+    "stok": 19
+  },
+  {
+    "id": 169,
+    "judul": "Eksplorasi Mikroservis: Studi Kasus",
+    "penulis": "Dewi Lestari",
+    "kategori": "Teknologi",
+    "stok": 18
+  },
+  {
+    "id": 170,
+    "judul": "Jejak di Taman Kota",
+    "penulis": "Arif Budiman",
+    "kategori": "Fiksi",
+    "stok": 19
+  },
+  {
+    "id": 171,
+    "judul": "Perjalanan Naskah Klasik",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Sejarah",
+    "stok": 0
+  },
+  {
+    "id": 172,
+    "judul": "Fenomena Astronomi Modern",
+    "penulis": "Reza Pahlevi",
+    "kategori": "Sains",
+    "stok": 14
+  },
+  {
+    "id": 173,
+    "judul": "Manajemen Rantai Pasok: Studi Kasus",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Bisnis",
+    "stok": 1
+  },
+  {
+    "id": 174,
+    "judul": "Memahami Perilaku Konsumen",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Psikologi",
+    "stok": 25
+  },
+  {
+    "id": 175,
+    "judul": "Panduan Desain Antarmuka",
+    "penulis": "Kartika Sari",
+    "kategori": "Desain",
+    "stok": 3
+  },
+  {
+    "id": 176,
+    "judul": "Prosa Kopi dan Senja: Studi Kasus",
+    "penulis": "Reza Pahlevi",
+    "kategori": "Sastra",
+    "stok": 24
+  },
+  {
+    "id": 177,
+    "judul": "Pengantar Kecerdasan Buatan",
+    "penulis": "Larasati Putri",
+    "kategori": "Teknologi",
+    "stok": 0
+  },
+  {
+    "id": 178,
+    "judul": "Rahasia Taman Kota: Pendekatan Praktis",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Fiksi",
+    "stok": 0
+  },
+  {
+    "id": 179,
+    "judul": "Arsip Naskah Klasik: Seri Pengayaan",
+    "penulis": "Kartika Sari",
+    "kategori": "Sejarah",
+    "stok": 20
+  },
+  {
+    "id": 180,
+    "judul": "Eksperimen Termodinamika: Seri Pengayaan",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sains",
+    "stok": 21
+  },
+  {
+    "id": 181,
+    "judul": "Manajemen Organisasi Agile",
+    "penulis": "Bagus Permana",
+    "kategori": "Bisnis",
+    "stok": 0
+  },
+  {
+    "id": 182,
+    "judul": "Mengelola Kreativitas Kerja",
+    "penulis": "Larasati Putri",
+    "kategori": "Psikologi",
+    "stok": 1
+  },
+  {
+    "id": 183,
+    "judul": "Konsep Grid Modern: Edisi Revisi",
+    "penulis": "Citra Kirana",
+    "kategori": "Desain",
+    "stok": 14
+  },
+  {
+    "id": 184,
+    "judul": "Antologi Ruang Tunggu",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Sastra",
+    "stok": 20
+  },
+  {
+    "id": 185,
+    "judul": "Implementasi Aplikasi Web",
+    "penulis": "Indah Permata",
+    "kategori": "Teknologi",
+    "stok": 19
+  },
+  {
+    "id": 186,
+    "judul": "Jejak di Bukit Sunyi",
+    "penulis": "Ratna Dewi",
+    "kategori": "Fiksi",
+    "stok": 19
+  },
+  {
+    "id": 187,
+    "judul": "Warisan Kerajaan Kuno: Pendekatan Praktis",
+    "penulis": "Arif Budiman",
+    "kategori": "Sejarah",
+    "stok": 4
+  },
+  {
+    "id": 188,
+    "judul": "Kajian Neurobiologi",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Sains",
+    "stok": 0
+  },
+  {
+    "id": 189,
+    "judul": "Kepemimpinan Operasional Ritel",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Bisnis",
+    "stok": 4
+  },
+  {
+    "id": 190,
+    "judul": "Kekuatan Pengambilan Keputusan: Kontemporer",
+    "penulis": "Putri Anggraini",
+    "kategori": "Psikologi",
+    "stok": 12
+  },
+  {
+    "id": 191,
+    "judul": "Komposisi Grid Modern",
+    "penulis": "Nisa Aulia",
+    "kategori": "Desain",
+    "stok": 20
+  },
+  {
+    "id": 192,
+    "judul": "Antologi Cahaya Pagi",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Sastra",
+    "stok": 2
+  },
+  {
+    "id": 193,
+    "judul": "Implementasi Pemrograman Python",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Teknologi",
+    "stok": 21
+  },
+  {
+    "id": 194,
+    "judul": "Senja di Jalan Setapak",
+    "penulis": "Arif Budiman",
+    "kategori": "Fiksi",
+    "stok": 11
+  },
+  {
+    "id": 195,
+    "judul": "Peta Maritim Nusantara",
+    "penulis": "Larasati Putri",
+    "kategori": "Sejarah",
+    "stok": 8
+  },
+  {
+    "id": 196,
+    "judul": "Fenomena Ilmu Material",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Sains",
+    "stok": 10
+  },
+  {
+    "id": 197,
+    "judul": "Pertumbuhan Layanan Pelanggan",
+    "penulis": "Sari Wulandari",
+    "kategori": "Bisnis",
+    "stok": 19
+  },
+  {
+    "id": 198,
+    "judul": "Keseimbangan Hubungan Sosial",
+    "penulis": "Sinta Maharani",
+    "kategori": "Psikologi",
+    "stok": 5
+  },
+  {
+    "id": 199,
+    "judul": "Eksperimen Tata Letak Editorial: Pendekatan Praktis",
+    "penulis": "Nisa Aulia",
+    "kategori": "Desain",
+    "stok": 14
+  },
+  {
+    "id": 200,
+    "judul": "Bunga Rampai Angin Selatan",
+    "penulis": "Dimas Saputra",
+    "kategori": "Sastra",
+    "stok": 22
+  },
+  {
+    "id": 201,
+    "judul": "Arsitektur Basis Data",
+    "penulis": "Citra Kirana",
+    "kategori": "Teknologi",
+    "stok": 24
+  },
+  {
+    "id": 202,
+    "judul": "Jejak di Pulau Karang: Kontemporer",
+    "penulis": "Ratna Dewi",
+    "kategori": "Fiksi",
+    "stok": 17
+  },
+  {
+    "id": 203,
+    "judul": "Peta Arsitektur Kolonial",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Sejarah",
+    "stok": 3
+  },
+  {
+    "id": 204,
+    "judul": "Prinsip Astronomi Modern: Lanjutan",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Sains",
+    "stok": 4
+  },
+  {
+    "id": 205,
+    "judul": "Kepemimpinan Investasi Berkelanjutan: Lanjutan",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Bisnis",
+    "stok": 2
+  },
+  {
+    "id": 206,
+    "judul": "Memahami Komunikasi Efektif",
+    "penulis": "Ratna Dewi",
+    "kategori": "Psikologi",
+    "stok": 24
+  },
+  {
+    "id": 207,
+    "judul": "Tipografi Produk Interaktif",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Desain",
+    "stok": 0
+  },
+  {
+    "id": 208,
+    "judul": "Prosa Musim Hujan",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Sastra",
+    "stok": 19
+  },
+  {
+    "id": 209,
+    "judul": "Dasar-Dasar API Modern",
+    "penulis": "Ratna Dewi",
+    "kategori": "Teknologi",
+    "stok": 14
+  },
+  {
+    "id": 210,
+    "judul": "Surat dari Lembah Kabut",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Fiksi",
+    "stok": 16
+  },
+  {
+    "id": 211,
+    "judul": "Peta Jalur Sutra: Untuk Pemula",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Sejarah",
+    "stok": 21
+  },
+  {
+    "id": 212,
+    "judul": "Dinamika Fisika Kuantum",
+    "penulis": "Indah Permata",
+    "kategori": "Sains",
+    "stok": 13
+  },
+  {
+    "id": 213,
+    "judul": "Pertumbuhan Keuangan Korporat",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Bisnis",
+    "stok": 19
+  },
+  {
+    "id": 214,
+    "judul": "Seni Hubungan Sosial",
+    "penulis": "Dina Mariana",
+    "kategori": "Psikologi",
+    "stok": 3
+  },
+  {
+    "id": 215,
+    "judul": "Prinsip Desain Antarmuka",
+    "penulis": "Arif Budiman",
+    "kategori": "Desain",
+    "stok": 1
+  },
+  {
+    "id": 216,
+    "judul": "Refleksi Angin Selatan",
+    "penulis": "Putri Anggraini",
+    "kategori": "Sastra",
+    "stok": 13
+  },
+  {
+    "id": 217,
+    "judul": "Integrasi Mikroservis",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Teknologi",
+    "stok": 11
+  },
+  {
+    "id": 218,
+    "judul": "Rahasia Bukit Sunyi: Lanjutan",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Fiksi",
+    "stok": 13
+  },
+  {
+    "id": 219,
+    "judul": "Perjalanan Perdagangan Rempah",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sejarah",
+    "stok": 3
+  },
+  {
+    "id": 220,
+    "judul": "Eksperimen Fisika Kuantum",
+    "penulis": "Dina Mariana",
+    "kategori": "Sains",
+    "stok": 20
+  },
+  {
+    "id": 221,
+    "judul": "Pertumbuhan Layanan Pelanggan: Pendekatan Praktis",
+    "penulis": "Kevin Halim",
+    "kategori": "Bisnis",
+    "stok": 0
+  },
+  {
+    "id": 222,
+    "judul": "Panduan Fokus dan Produktivitas",
+    "penulis": "Kartika Sari",
+    "kategori": "Psikologi",
+    "stok": 19
+  },
+  {
+    "id": 223,
+    "judul": "Panduan Produk Interaktif",
+    "penulis": "Maya Sari",
+    "kategori": "Desain",
+    "stok": 12
+  },
+  {
+    "id": 224,
+    "judul": "Bunga Rampai Kata yang Tertinggal",
+    "penulis": "Kartika Sari",
+    "kategori": "Sastra",
+    "stok": 3
+  },
+  {
+    "id": 225,
+    "judul": "Implementasi Sistem Terdistribusi",
+    "penulis": "Dimas Saputra",
+    "kategori": "Teknologi",
+    "stok": 18
+  },
+  {
+    "id": 226,
+    "judul": "Senja di Jalan Setapak: Edisi Revisi",
+    "penulis": "Sari Wulandari",
+    "kategori": "Fiksi",
+    "stok": 21
+  },
+  {
+    "id": 227,
+    "judul": "Arsip Kota-Kota Tua",
+    "penulis": "Larasati Putri",
+    "kategori": "Sejarah",
+    "stok": 17
+  },
+  {
+    "id": 228,
+    "judul": "Prinsip Oseanografi",
+    "penulis": "Indah Permata",
+    "kategori": "Sains",
+    "stok": 2
+  },
+  {
+    "id": 229,
+    "judul": "Manajemen Bisnis Rintisan",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Bisnis",
+    "stok": 4
+  },
+  {
+    "id": 230,
+    "judul": "Panduan Ketahanan Mental",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Psikologi",
+    "stok": 8
+  },
+  {
+    "id": 231,
+    "judul": "Panduan Desain Grafis",
+    "penulis": "Taufik Hidayat",
+    "kategori": "Desain",
+    "stok": 11
+  },
+  {
+    "id": 232,
+    "judul": "Esai Malam Panjang: Untuk Pemula",
+    "penulis": "Sari Wulandari",
+    "kategori": "Sastra",
+    "stok": 14
+  },
+  {
+    "id": 233,
+    "judul": "Dasar-Dasar Basis Data: Kontemporer",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Teknologi",
+    "stok": 15
+  },
+  {
+    "id": 234,
+    "judul": "Bayangan Bukit Sunyi",
+    "penulis": "Sinta Maharani",
+    "kategori": "Fiksi",
+    "stok": 8
+  },
+  {
+    "id": 235,
+    "judul": "Sejarah Singkat Jalur Sutra",
+    "penulis": "Kevin Halim",
+    "kategori": "Sejarah",
+    "stok": 23
+  },
+  {
+    "id": 236,
+    "judul": "Fenomena Termodinamika",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Sains",
+    "stok": 0
+  },
+  {
+    "id": 237,
+    "judul": "Manajemen Investasi Berkelanjutan",
+    "penulis": "Citra Kirana",
+    "kategori": "Bisnis",
+    "stok": 3
+  },
+  {
+    "id": 238,
+    "judul": "Kesadaran Ketahanan Mental: Jilid II",
+    "penulis": "Rendra Pratama",
+    "kategori": "Psikologi",
+    "stok": 21
+  },
+  {
+    "id": 239,
+    "judul": "Konsep Komunikasi Visual: Untuk Pemula",
+    "penulis": "Indah Permata",
+    "kategori": "Desain",
+    "stok": 13
+  },
+  {
+    "id": 240,
+    "judul": "Kumpulan Jendela Kereta",
+    "penulis": "Indah Permata",
+    "kategori": "Sastra",
+    "stok": 15
+  },
+  {
+    "id": 241,
+    "judul": "Integrasi API Modern",
+    "penulis": "Arif Budiman",
+    "kategori": "Teknologi",
+    "stok": 1
+  },
+  {
+    "id": 242,
+    "judul": "Jejak di Bukit Sunyi: Jilid II",
+    "penulis": "Sinta Maharani",
+    "kategori": "Fiksi",
+    "stok": 5
+  },
+  {
+    "id": 243,
+    "judul": "Kisah Kebangkitan Asia",
+    "penulis": "Bagus Permana",
+    "kategori": "Sejarah",
+    "stok": 5
+  },
+  {
+    "id": 244,
+    "judul": "Struktur Biologi Molekuler",
+    "penulis": "Sari Wulandari",
+    "kategori": "Sains",
+    "stok": 9
+  },
+  {
+    "id": 245,
+    "judul": "Ekonomi Organisasi Agile",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Bisnis",
+    "stok": 14
+  },
+  {
+    "id": 246,
+    "judul": "Mengelola Kecerdasan Emosional",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Psikologi",
+    "stok": 13
+  },
+  {
+    "id": 247,
+    "judul": "Komposisi Pengalaman Pengguna",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Desain",
+    "stok": 17
+  },
+  {
+    "id": 248,
+    "judul": "Refleksi Musim Hujan",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Sastra",
+    "stok": 2
+  },
+  {
+    "id": 249,
+    "judul": "Keamanan API Modern",
+    "penulis": "Rendra Pratama",
+    "kategori": "Teknologi",
+    "stok": 25
+  },
+  {
+    "id": 250,
+    "judul": "Senja di Ujung Dermaga",
+    "penulis": "Budi Hartono",
+    "kategori": "Fiksi",
+    "stok": 2
+  },
+  {
+    "id": 251,
+    "judul": "Perjalanan Kota-Kota Tua",
+    "penulis": "Nisa Aulia",
+    "kategori": "Sejarah",
+    "stok": 0
+  },
+  {
+    "id": 252,
+    "judul": "Dinamika Astronomi Modern: Studi Kasus",
+    "penulis": "Ratna Dewi",
+    "kategori": "Sains",
+    "stok": 13
+  },
+  {
+    "id": 253,
+    "judul": "Model Organisasi Agile",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Bisnis",
+    "stok": 0
+  },
+  {
+    "id": 254,
+    "judul": "Psikologi Komunikasi Efektif",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Psikologi",
+    "stok": 11
+  },
+  {
+    "id": 255,
+    "judul": "Prinsip Identitas Visual: Edisi Revisi",
+    "penulis": "Citra Kirana",
+    "kategori": "Desain",
+    "stok": 2
+  },
+  {
+    "id": 256,
+    "judul": "Refleksi Musim Hujan: Pendekatan Praktis",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Sastra",
+    "stok": 2
+  },
+  {
+    "id": 257,
+    "judul": "Integrasi Pengembangan Frontend",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Teknologi",
+    "stok": 0
+  },
+  {
+    "id": 258,
+    "judul": "Jejak di Pasar Malam",
+    "penulis": "Citra Kirana",
+    "kategori": "Fiksi",
+    "stok": 22
+  },
+  {
+    "id": 259,
+    "judul": "Kronik Kebangkitan Asia",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Sejarah",
+    "stok": 25
+  },
+  {
+    "id": 260,
+    "judul": "Dinamika Ekologi Tropis",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Sains",
+    "stok": 6
+  },
+  {
+    "id": 261,
+    "judul": "Ekonomi Ekonomi Kreatif",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Bisnis",
+    "stok": 9
+  },
+  {
+    "id": 262,
+    "judul": "Keseimbangan Kebiasaan Sehari-hari",
+    "penulis": "Yusuf Maulana",
+    "kategori": "Psikologi",
+    "stok": 16
+  },
+  {
+    "id": 263,
+    "judul": "Estetika Pengalaman Pengguna",
+    "penulis": "Indah Permata",
+    "kategori": "Desain",
+    "stok": 5
+  },
+  {
+    "id": 264,
+    "judul": "Monolog Malam Panjang: Untuk Pemula",
+    "penulis": "Putri Anggraini",
+    "kategori": "Sastra",
+    "stok": 5
+  },
+  {
+    "id": 265,
+    "judul": "Implementasi Pemrograman Python: Lanjutan",
+    "penulis": "Kartika Sari",
+    "kategori": "Teknologi",
+    "stok": 0
+  },
+  {
+    "id": 266,
+    "judul": "Langkah Menuju Rumah Kaca",
+    "penulis": "Bagus Permana",
+    "kategori": "Fiksi",
+    "stok": 12
+  },
+  {
+    "id": 267,
+    "judul": "Transformasi Kota-Kota Tua",
+    "penulis": "Maya Sari",
+    "kategori": "Sejarah",
+    "stok": 20
+  },
+  {
+    "id": 268,
+    "judul": "Kajian Kimia Organik",
+    "penulis": "Reza Pahlevi",
+    "kategori": "Sains",
+    "stok": 3
+  },
+  {
+    "id": 269,
+    "judul": "Pertumbuhan Transformasi Bisnis",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Bisnis",
+    "stok": 21
+  },
+  {
+    "id": 270,
+    "judul": "Seni Kebiasaan Sehari-hari",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Psikologi",
+    "stok": 0
+  },
+  {
+    "id": 271,
+    "judul": "Komposisi Identitas Visual",
+    "penulis": "Andi Kurniawan",
+    "kategori": "Desain",
+    "stok": 24
+  },
+  {
+    "id": 272,
+    "judul": "Dialog Angin Selatan",
+    "penulis": "Kevin Halim",
+    "kategori": "Sastra",
+    "stok": 19
+  },
+  {
+    "id": 273,
+    "judul": "Integrasi Sistem Terdistribusi",
+    "penulis": "Arif Budiman",
+    "kategori": "Teknologi",
+    "stok": 25
+  },
+  {
+    "id": 274,
+    "judul": "Bayangan Bukit Sunyi: Studi Kasus",
+    "penulis": "Larasati Putri",
+    "kategori": "Fiksi",
+    "stok": 4
+  },
+  {
+    "id": 275,
+    "judul": "Kronik Budaya Pesisir",
+    "penulis": "Fajar Nugroho",
+    "kategori": "Sejarah",
+    "stok": 17
+  },
+  {
+    "id": 276,
+    "judul": "Eksperimen Oseanografi",
+    "penulis": "Eko Prasetyo",
+    "kategori": "Sains",
+    "stok": 4
+  },
+  {
+    "id": 277,
+    "judul": "Analisis Organisasi Agile: Edisi Revisi",
+    "penulis": "Rendra Pratama",
+    "kategori": "Bisnis",
+    "stok": 14
+  },
+  {
+    "id": 278,
+    "judul": "Psikologi Fokus dan Produktivitas: Seri Pengayaan",
+    "penulis": "Rendra Pratama",
+    "kategori": "Psikologi",
+    "stok": 17
+  },
+  {
+    "id": 279,
+    "judul": "Estetika Identitas Visual",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Desain",
+    "stok": 18
+  },
+  {
+    "id": 280,
+    "judul": "Esai Musim Hujan",
+    "penulis": "Putri Anggraini",
+    "kategori": "Sastra",
+    "stok": 0
+  },
+  {
+    "id": 281,
+    "judul": "Pengantar Kecerdasan Buatan: Lanjutan",
+    "penulis": "Kevin Halim",
+    "kategori": "Teknologi",
+    "stok": 11
+  },
+  {
+    "id": 282,
+    "judul": "Cerita dari Ujung Dermaga: Jilid II",
+    "penulis": "Dr. Bima Santoso",
+    "kategori": "Fiksi",
+    "stok": 10
+  },
+  {
+    "id": 283,
+    "judul": "Perjalanan Maritim Nusantara",
+    "penulis": "Dewi Lestari",
+    "kategori": "Sejarah",
+    "stok": 14
+  },
+  {
+    "id": 284,
+    "judul": "Kajian Ilmu Material",
+    "penulis": "Dimas Saputra",
+    "kategori": "Sains",
+    "stok": 19
+  },
+  {
+    "id": 285,
+    "judul": "Inovasi Layanan Pelanggan: Jilid II",
+    "penulis": "Arif Budiman",
+    "kategori": "Bisnis",
+    "stok": 1
+  },
+  {
+    "id": 286,
+    "judul": "Panduan Hubungan Sosial",
+    "penulis": "Nadia Kusuma",
+    "kategori": "Psikologi",
+    "stok": 15
+  },
+  {
+    "id": 287,
+    "judul": "Sistem Ilustrasi Digital",
+    "penulis": "Rendra Pratama",
+    "kategori": "Desain",
+    "stok": 7
+  },
+  {
+    "id": 288,
+    "judul": "Sajak Suara dari Timur",
+    "penulis": "Nisa Aulia",
+    "kategori": "Sastra",
+    "stok": 10
+  },
+  {
+    "id": 289,
+    "judul": "Implementasi Basis Data",
+    "penulis": "Rizky Ramadhan",
+    "kategori": "Teknologi",
+    "stok": 1
+  },
+  {
+    "id": 290,
+    "judul": "Lentera Pulau Karang",
+    "penulis": "Kartika Sari",
+    "kategori": "Fiksi",
+    "stok": 5
+  },
+  {
+    "id": 291,
+    "judul": "Sejarah Singkat Arsitektur Kolonial",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Sejarah",
+    "stok": 17
+  },
+  {
+    "id": 292,
+    "judul": "Kajian Fisika Kuantum",
+    "penulis": "Wahyu Setiawan",
+    "kategori": "Sains",
+    "stok": 20
+  },
+  {
+    "id": 293,
+    "judul": "Manajemen Transformasi Bisnis",
+    "penulis": "Maya Sari",
+    "kategori": "Bisnis",
+    "stok": 24
+  },
+  {
+    "id": 294,
+    "judul": "Kesadaran Fokus dan Produktivitas",
+    "penulis": "Rendra Pratama",
+    "kategori": "Psikologi",
+    "stok": 0
+  },
+  {
+    "id": 295,
+    "judul": "Komposisi Identitas Visual: Kontemporer",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Desain",
+    "stok": 17
+  },
+  {
+    "id": 296,
+    "judul": "Bunga Rampai Kopi dan Senja",
+    "penulis": "Maya Sari",
+    "kategori": "Sastra",
+    "stok": 5
+  },
+  {
+    "id": 297,
+    "judul": "Navigasi API Modern",
+    "penulis": "Galih Rakasiwi",
+    "kategori": "Teknologi",
+    "stok": 3
+  },
+  {
+    "id": 298,
+    "judul": "Bayangan Stasiun Tua",
+    "penulis": "Hendra Wijaya",
+    "kategori": "Fiksi",
+    "stok": 2
+  },
+  {
+    "id": 299,
+    "judul": "Peta Kerajaan Kuno",
+    "penulis": "Dina Mariana",
+    "kategori": "Sejarah",
+    "stok": 12
+  },
+  {
+    "id": 300,
+    "judul": "Analisis Genetika Dasar",
+    "penulis": "Larasati Putri",
+    "kategori": "Sains",
+    "stok": 10
+  }
+]
